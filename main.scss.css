@@ -3739,6 +3739,7 @@ pre.code-box {
   position: relative;
   white-space: pre-wrap;
   z-index: 0;
+  border-radius: 0 0 10px 10px;
 }
 pre.code-box div,pre.code-box pre,pre.code-box span {
   paddding-bottom: 0 !important;
