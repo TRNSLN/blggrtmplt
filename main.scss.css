@@ -3727,11 +3727,11 @@ span.dropcap,span.firstcharacter {
 pre.code-box {
   word-wrap: break-word;
   background-image: linear-gradient(hsla(0,0%,100%,.133) 50%,rgba(0,0,0,.067) 0);
-  background-size: 38px 38px;
+  background-size: 42px 42px;
   border: 1px solid hsla(0,0%,47%,.333);
   display: block;
-  font: 11px Monaco,Courier New,DejaVu Sans Mono,Bitstream Vera Sans Mono,monospace;
-  line-height: 19px !important;
+  font: 14px Monaco,Courier New,DejaVu Sans Mono,Bitstream Vera Sans Mono,monospace;
+  line-height: 21px !important;
   margin: 0;
   overflow: visible;
   overflow-y: hidden;
@@ -3761,15 +3761,16 @@ pre.code-box br {
 body .pre-header a {
   color: #fff !important;
   display: block;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1em;
   padding: 5px 10px;
+  border-radius: 10px 10px 0 0;
 }
 .pre-header .copy-all-message {
   background: #83cc40;
   box-sizing: border-box;
   color: #fff;
-  font-size: 12px;
+  font-size: 14px;
   padding: 0 10px;
   position: absolute;
   top: 100%;
